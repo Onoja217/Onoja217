@@ -37,7 +37,9 @@ The projects below include both independently maintained work and contributions 
 |---|---|
 | [Onoja.dev](https://onoja.is-a.dev/) · [Source](https://github.com/Onoja217/Onoja-dev) | Personal engineering portfolio built with React, TypeScript, and Vite; responsive UI, project case studies, metadata, and quality checks. |
 | [CampusFlow](https://github.com/Onoja217/campusflow-next217) | Python helpdesk ticket tracker with a CLI and browser dashboard, validation, priority calculation, filtering, reporting, and JSON persistence. |
-| [Lizzie's Tech Digital Academy](https://github.com/Onoja217/Lizzie-Tech-Digital-Academy) | Django application for course discovery, enquiries, student registration, authenticated dashboards, and course administration. |
+| [SupportDesk](https://github.com/Onoja217/SupportDesk) | Go/Gin and PostgreSQL customer-support API in active development, with domain/application boundaries, Argon2id password hashing, and disposable-PostgreSQL CI. Its [API foundation](https://github.com/Onoja217/SupportDesk/pull/1) and [registration follow-up](https://github.com/Onoja217/SupportDesk/pull/5) remain draft and unmerged. |
+| [Go Text Processor](https://github.com/Onoja217/go-reloaded) | Go CLI for text transformations and formatting. A [hexadecimal/binary parsing fix with regression tests](https://github.com/Onoja217/go-reloaded/pull/1) is under review; the repository currently has no GitHub Actions workflow. |
+| [Lizzie's Tech Digital Academy](https://github.com/Onoja217/Lizzie-Tech-Digital-Academy) | Django application for course discovery, enquiries, student registration, authenticated dashboards, and course administration; security hardening remains under draft review. |
 
 ### Stonez Digital — collaborative product contributions
 
