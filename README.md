@@ -7,7 +7,6 @@
 
 <a href="https://onoja.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-onoja.is--a.dev-0B6E99?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/onoja-monday-ojonugba-2084b3404/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:onojamondayojonugba@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 **Software Engineer | Go, Python, TypeScript, Backend Systems & Cloud Applications**
 
@@ -100,7 +99,6 @@ I'm open to connecting with developers, contributing to meaningful projects, and
 
 <a href="https://onoja.is-a.dev/">Website</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/onoja-monday-ojonugba-2084b3404/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="mailto:onojamondayojonugba@gmail.com">Email</a> &nbsp;·&nbsp;
 <a href="https://github.com/Onoja217">GitHub</a>
 
 <br/><br/>
