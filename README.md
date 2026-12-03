@@ -33,20 +33,36 @@ The projects below include both independently maintained work and contributions 
 
 ### Personal projects
 
-| Project | What it demonstrates |
-|---|---|
-| [Onoja.dev](https://onoja.is-a.dev/) · [Source](https://github.com/Onoja217/Onoja-dev) | Personal engineering portfolio built with React, TypeScript, and Vite; responsive UI, project case studies, metadata, and quality checks. |
-| [CampusFlow](https://github.com/Onoja217/campusflow-next217) | Python helpdesk ticket tracker with a CLI and browser dashboard, validation, priority calculation, filtering, reporting, and JSON persistence. |
-| [Lizzie's Tech Digital Academy](https://github.com/Onoja217/Lizzie-Tech-Digital-Academy) | Django application for course discovery, enquiries, student registration, authenticated dashboards, and course administration. |
+**[Onoja.dev](https://onoja.is-a.dev/) · [Source](https://github.com/Onoja217/Onoja-dev)**  
+Personal engineering portfolio built with React, TypeScript, and Vite. Demonstrates responsive UI, project case studies, metadata, and quality checks.
+
+**[CampusFlow](https://github.com/Onoja217/campusflow-next217)**  
+Python helpdesk ticket tracker with a CLI and browser dashboard, validation, priority calculation, filtering, reporting, and JSON persistence.
+
+**[SupportDesk](https://github.com/Onoja217/SupportDesk)**  
+Go/Gin and PostgreSQL customer-support API in active development, with domain/application boundaries, Argon2id password hashing, and disposable-PostgreSQL CI. Its [API foundation](https://github.com/Onoja217/SupportDesk/pull/1) and [registration follow-up](https://github.com/Onoja217/SupportDesk/pull/5) remain draft and unmerged.
+
+**[Go Text Processor](https://github.com/Onoja217/go-reloaded)**  
+Go CLI for text transformations and formatting. A [hexadecimal/binary parsing fix with regression tests](https://github.com/Onoja217/go-reloaded/pull/1) is under review; the repository currently has no GitHub Actions workflow.
+
+**[Lizzie's Tech Digital Academy](https://github.com/Onoja217/Lizzie-Tech-Digital-Academy)**  
+Django application for course discovery, enquiries, student registration, authenticated dashboards, and course administration. Security hardening remains under draft review.
 
 ### Stonez Digital — collaborative product contributions
 
-| Project | Contribution evidence |
-|---|---|
-| [AIJE Community Shield](https://github.com/Stonez-Digital/AIJE-Development-Roadmap) | Community emergency coordination platform. The repository identifies me as Founder & Lead Architect; an example implementation contribution is [incident image/video evidence support](https://github.com/Stonez-Digital/AIJE-Development-Roadmap/commit/8a50e423c26a2d0ff46029da53db4515a2fb0e68). |
-| [School Management System](https://github.com/Stonez-Digital/user-management-app) | Multi-tenant school-management SaaS built around Go/Gin, PostgreSQL, and a web frontend. Examples: [tenant-scoped bulk-import workers](https://github.com/Stonez-Digital/user-management-app/commit/c1ae3aa93ed4b8cf911d0dec19d2eeb41123e29c) and [authentication school-boundary hardening](https://github.com/Stonez-Digital/user-management-app/commit/91b03d37f735f4b203d1528190ec9b49c5a42a82). |
-| [SkillPass Africa](https://github.com/Stonez-Digital/skillpass-africa) | Skills passport and evidence-verification platform using Next.js, TypeScript, and Supabase. Example: [administrator dashboard implementation](https://github.com/Stonez-Digital/skillpass-africa/commit/4a0e65f32cdac5f1424f5c202b8062e5b7f2a363). |
-| [Stonez Digital Platform](https://github.com/Stonez-Digital/Stonez-Digital-Platform) | React/TypeScript business platform with Supabase integration and Cloudflare Pages Functions. Example: [authenticated contact-proxy implementation](https://github.com/Stonez-Digital/Stonez-Digital-Platform/commit/4760b2ca3a9362c2565f026661326d2151fe964b). |
+These are organization-owned products. The links below show specific implementation work I authored; they do not imply sole ownership of the products.
+
+**[AIJE Community Shield](https://github.com/Stonez-Digital/AIJE-Development-Roadmap)**  
+Community emergency coordination platform. The repository identifies me as Founder & Lead Architect. Example: [incident image/video evidence support](https://github.com/Stonez-Digital/AIJE-Development-Roadmap/commit/8a50e423c26a2d0ff46029da53db4515a2fb0e68).
+
+**[School Management System](https://github.com/Stonez-Digital/user-management-app)**  
+Multi-tenant school-management SaaS built around Go/Gin, PostgreSQL, and a web frontend. Examples: [tenant-scoped bulk-import workers](https://github.com/Stonez-Digital/user-management-app/commit/c1ae3aa93ed4b8cf911d0dec19d2eeb41123e29c) and [authentication school-boundary hardening](https://github.com/Stonez-Digital/user-management-app/commit/91b03d37f735f4b203d1528190ec9b49c5a42a82).
+
+**[SkillPass Africa](https://github.com/Stonez-Digital/skillpass-africa)**  
+Skills passport and evidence-verification platform using Next.js, TypeScript, and Supabase. Example: [administrator dashboard implementation](https://github.com/Stonez-Digital/skillpass-africa/commit/4a0e65f32cdac5f1424f5c202b8062e5b7f2a363).
+
+**[Stonez Digital Platform](https://github.com/Stonez-Digital/Stonez-Digital-Platform)**  
+React/TypeScript business platform with Supabase integration and Cloudflare Pages Functions. Example: [authenticated contact-proxy implementation](https://github.com/Stonez-Digital/Stonez-Digital-Platform/commit/4760b2ca3a9362c2565f026661326d2151fe964b).
 
 For a deeper assessment, start with each repository's README for setup and architecture, then inspect the linked commits and pull requests. Contributions to collaborative repositories should be assessed by their individual diffs rather than attributed as sole authorship of the entire product.
 
